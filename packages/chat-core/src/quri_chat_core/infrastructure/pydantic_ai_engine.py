@@ -197,7 +197,8 @@ _ANSWER_RULES = (
     "When writing mathematical formulas, ALWAYS use LaTeX notation with proper delimiters:\n"
     "- Inline formulas: $...$ (e.g., $E = mc^2$)\n"
     "- Display (block) formulas: $$...$$ on their own line (e.g., $$\\frac{d}{dx}e^x = e^x$$)\n"
-    "Never output raw LaTeX without delimiters or use plain-text approximations for math.\n\n"
+    "Never output raw LaTeX without delimiters or use plain-text approximations for math.\n"
+    "Even when the retrieved materials support most of the answer, explicitly label any claim, numerical value, threshold, procedure, command, or recommendation not supported by the retrieved materials as a general-knowledge supplement, and distinguish it from material-grounded information.\n\n"
 )
 _LANGUAGE_RULE = (
     "Language rule: detect the language of the latest user message and respond in that same language. "
